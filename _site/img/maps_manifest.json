@@ -1,19 +1,15 @@
 {
   "site": "landau",
   "n_top": 100,
-  "n_placed": 97,
-  "n_unplaced_no_geocode": 3,
+  "n_placed": 100,
+  "n_unplaced_no_geocode": 0,
   "n_unplaced_no_institution": 0,
-  "unplaced": [
-    "#19 Runbo Li [The High School Affiliated to Renmin University of China]",
-    "#80 Melvyn B. Nathanson [Lehman College, CUNY]",
-    "#85 Roger A. Horn [University of Utah]"
-  ],
+  "unplaced": [],
   "maps": [
     {
       "file": "10_top100_overview.png",
-      "stated_count": 97,
-      "drawn_count": 97,
+      "stated_count": 100,
+      "drawn_count": 100,
       "match": true,
       "names": [
         "Janos Pintz",
@@ -34,6 +30,7 @@
         "Jörg Brüdern",
         "Hugh Lowell Montgomery",
         "Jie Wu",
+        "Runbo Li",
         "Paul Pollack",
         "Joni Teräväinen",
         "K. Soundararajan",
@@ -94,10 +91,12 @@
         "Lilu Zhao",
         "Tao Zhan",
         "Peter Sarnak",
+        "Melvyn B. Nathanson",
         "S. Salerno",
         "Imre Kátai",
         "Jerzy Kaczorowski",
         "Sun-Kai Leung",
+        "Roger A. Horn",
         "Efrat Bank",
         "Michael Th. Rassias",
         "Lasse Grimmelt",
@@ -114,12 +113,12 @@
         "Hugh C. Williams",
         "Minggao Lu"
       ],
-      "unplaced_no_geocode_in_region": 3
+      "unplaced_no_geocode_in_region": 0
     },
     {
       "file": "11_top100_north_america.png",
-      "stated_count": 35,
-      "drawn_count": 35,
+      "stated_count": 37,
+      "drawn_count": 37,
       "match": true,
       "names": [
         "Henryk Iwaniec",
@@ -154,11 +153,13 @@
         "Tristan Freiberg",
         "Mayank Pandey",
         "Peter Sarnak",
+        "Melvyn B. Nathanson",
+        "Roger A. Horn",
         "Alex Kontorovich",
         "Greg Martin",
         "Hugh C. Williams"
       ],
-      "unplaced_no_geocode_in_region": 2
+      "unplaced_no_geocode_in_region": 0
     },
     {
       "file": "12_top100_europe.png",
@@ -212,10 +213,11 @@
     },
     {
       "file": "13_top100_asia.png",
-      "stated_count": 18,
-      "drawn_count": 18,
+      "stated_count": 19,
+      "drawn_count": 19,
       "match": true,
       "names": [
+        "Runbo Li",
         "Stephan Baier",
         "Yoichi Motohashi",
         "Igor E. Shparlinski",
@@ -235,7 +237,7 @@
         "Matt Visser",
         "Minggao Lu"
       ],
-      "unplaced_no_geocode_in_region": 1
+      "unplaced_no_geocode_in_region": 0
     },
     {
       "file": "14_top100_other.png",
@@ -254,7 +256,7 @@
     "legacy_gb_cache": 77,
     "verified:2026-06-15(Claude,web; main campus)": 4,
     "https://openalex.org/I197681013:mgpschool2026-07-04": 1,
-    "openalex": 8,
+    "openalex": 11,
     "verified:2026-06-20(Claude,web)": 5,
     "verified:web (Claude,2026-07-11)": 1,
     "manual:wikipedia-coords 2026-06-19": 1
